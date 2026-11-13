@@ -86,3 +86,16 @@ granth/siddhi-vinishchaya-*/img/
 # rendered/scratch page images are never committed
 **/img_low/
 **/scratch/
+
+# ---------------------------------------------------------------- granth/: केवल व्याख्या
+# GitHub पर granth/ में केवल हर ग्रन्थ की तैयार व्याख्या (vyakhya/ की docx + pdf) रहती है।
+# मूल, parts, addenda, स्क्रिप्ट आदि सब स्थानीय ही रहते हैं।
+/granth/**
+!/granth/**/
+!/granth/**/vyakhya/*.docx
+!/granth/**/vyakhya/*.pdf
+# पुराने संस्करण और Word की lock-फ़ाइलें फिर भी बाहर
+/granth/**/_v1/**
+/granth/**/*_v1.docx
+/granth/**/*_v1.pdf
+/granth/**/~$*

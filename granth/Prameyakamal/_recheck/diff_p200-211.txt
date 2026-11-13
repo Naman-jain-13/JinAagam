@@ -1,4 +1,0 @@
-  File "E:\Projects\JinAagam\granth\Prameyakamal\compare_readings.py", line 105
-    print(f"  {real} पाठ-भेद · {spell} वर्तनी-भेद
-          ^
-SyntaxError: unterminated f-string literal (detected at line 105)
