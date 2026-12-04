@@ -99,3 +99,16 @@ granth/siddhi-vinishchaya-*/img/
 /granth/**/*_v1.docx
 /granth/**/*_v1.pdf
 /granth/**/~$*
+
+# Google Drive हर फ़ोल्डर में आइकन के लिए desktop.ini बनाता है — ग्रन्थ का अंग नहीं
+desktop.ini
+
+# पुराने/सहायक निर्माण — प्रकाशित नहीं
+/granth/**/vyakhya/_*
+/granth/niyamsar/vyakhya/Niyamsar_Vyakhya.pdf
+# अन्य अनुवादक का ग्रन्थ (केवल स्थानीय उपयोग)
+/granth/sarvarthasiddhi/
+# 100 MB से बड़ी — केवल Release में
+/granth/bhagavati-aradhana/vyakhya/Bhagavati_Aradhana_Vyakhya.pdf
+.tmp.driveupload/
+.tmp.drivedownload/
